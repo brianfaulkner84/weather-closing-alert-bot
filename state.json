@@ -1,4 +1,9 @@
 {
-  "last_digest_date": "2026-12-22",
-  "last_alerts": []
+  "last_digest_date": "2026-12-23",
+  "last_alerts": [
+    "closing:La Crosse:closed",
+    "snow:Burns",
+    "snow:La Crosse",
+    "snow:Tomah"
+  ]
 }
